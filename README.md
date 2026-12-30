@@ -1,3 +1,6 @@
+# No longer updated or supported. Please use the new version: 
+https://github.com/panicaz/TarkovSettingsRust
+
 # tarkov-settings (fullscreen hotkey +presets fork)
 ![screenshot](./1.png)
 
